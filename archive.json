@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "items": [
     {
       "id": "dramatic-co2-2024",
@@ -1212,6 +1212,40 @@
       ],
       "summary": "基于实测大气背景的MODTRAN6灵敏度实验揭示夜间甲烷探测受垂直热结构、波段饱和及地表发射率异质性共同限制；即使九倍甲烷增强，在案例地表误差条件下SNR仍低于2。",
       "report_url": "https://ziqing0701.github.io/paper-digest/reports/2026-W48.html#elum-viirs-nighttime-methane-2026"
+    },
+    {
+      "id": "chen-fluorescence-polarization-pm25-2026",
+      "date": "2026-12-03",
+      "week": "2026-W49",
+      "title": "Classification-constrained retrieval of PM₂.₅ vertical profiles from fluorescence-raman-mie polarization lidar",
+      "authors": [
+        "Siying Chen",
+        "Yingjie Shu",
+        "He Chen",
+        "Pan Guo",
+        "Yurong Jiang",
+        "Guoxing Hu",
+        "Xiaolei Zhang",
+        "Haokai Yang",
+        "Mengjun Feng",
+        "Yue Cao",
+        "Kaitong Zhang"
+      ],
+      "journal": "Atmospheric Measurement Techniques",
+      "year": 2026,
+      "doi": "10.5194/amt-19-6517-2026",
+      "category": "科研",
+      "topic": "退偏与荧光联合分类约束 PM₂.₅ 廓线反演及混合颗粒光学解混",
+      "keywords": [
+        "偏振激光雷达",
+        "荧光容量",
+        "粒子退偏比",
+        "PM₂.₅",
+        "气溶胶分类",
+        "组分解混"
+      ],
+      "summary": "北京夜间观测中，退偏比与荧光容量联合筛选训练样本，在按日期留出的 411 个小时样本中使近地面 PM₂.₅ 反演 RMSE 从 28.04 降至 17.32 μg/m³（38.2%）。混合层采用三组分光学解混，廓线表现获气象观测的一致性支持。",
+      "report_url": "https://ziqing0701.github.io/paper-digest/reports/2026-W49.html#chen-fluorescence-polarization-pm25-2026"
     }
   ]
 }
