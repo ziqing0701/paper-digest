@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-09",
   "items": [
     {
       "id": "dramatic-co2-2024",
@@ -1246,6 +1246,44 @@
       ],
       "summary": "北京夜间观测中，退偏比与荧光容量联合筛选训练样本，在按日期留出的 411 个小时样本中使近地面 PM₂.₅ 反演 RMSE 从 28.04 降至 17.32 μg/m³（38.2%）。混合层采用三组分光学解混，廓线表现获气象观测的一致性支持。",
       "report_url": "https://ziqing0701.github.io/paper-digest/reports/2026-W49.html#chen-fluorescence-polarization-pm25-2026"
+    },
+    {
+      "id": "ji-metasurface-polarization-fmcw-lidar-2026",
+      "date": "2026-12-09",
+      "week": "2026-W50",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "authors": [
+        "Jitao Ji",
+        "Junyi Wang",
+        "Chengting Shen",
+        "Chen Wang",
+        "Zhizhang Wang",
+        "Xueyun Li",
+        "Jiacheng Sun",
+        "Zhenxing Sun",
+        "Kelan Chen",
+        "Xian Long",
+        "Yuxin Ma",
+        "Xiangfei Chen",
+        "Weiji He",
+        "Shining Zhu",
+        "Tao Li"
+      ],
+      "journal": "Nature Communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-79950-3",
+      "category": "科研",
+      "topic": "超表面全Stokes偏振FMCW激光雷达、反射虚像路径判别与多维感知",
+      "keywords": [
+        "超表面",
+        "FMCW LiDAR",
+        "全Stokes",
+        "偏振",
+        "虚像",
+        "可辨识性"
+      ],
+      "summary": "将超表面六通道偏振分析与FMCW测距测速结合，报告平均偏振测量误差0.0193、测距精度3.7 mm、测速精度3 mm/s；受控反射场景中AoLP提供区分实体与虚像的额外信息。",
+      "report_url": "reports/2026-W50.html#ji-metasurface-polarization-fmcw-lidar-2026"
     }
   ]
 }
